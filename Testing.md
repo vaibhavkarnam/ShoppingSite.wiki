@@ -16,14 +16,21 @@
 - Alice can view all the products that she has ordered to date under the "Your Orders" tab.
 - Alice can view all the products that she has returned to date on "Returned Products" tab
 
-5)Alice can see all her favorite/liked products under the "liked products" tab.
+5)
+-Alice can see all her favorite/liked products under the "liked products" tab.
+-Bob can see all the products that he has created under the "your products" tab
+- Bob can see all the customers who are following him under the "Followed" tab.
 
-6)Bob can see all the products that he has created under the "your products" tab
+6)Bob being the seller can create the products, bob goes to profile page and clicks on link "Create Product" , fills in all the details and clicks on "create" and the product will be created.
 
-7)Bob can see all the customers who are following him under the "Followed" tab.
+7)A product consists of "Product Reviews" and "Questions". The customers can give the reviews about the product.
+Alice searches for a product "Iphone" and then clicks on the particular product from the product list screen and that navigates her to product details screen.
 
-8)Bob being the seller can create the products, bob goes to profile page and clicks on link "Create Product" , fills in all the details and clicks on "create" and the product will be created.
+-In the product details page under "Write a review" tab, Alice writes a review and post it.
+-In the product details page Alice asks specific questions related to the product and post it.
+- Alice orders the "Iphone" in the details page and the product will be shown to Alice in the profile page.
+- Alice can return the product if she wants to return.
 
-9)A product consists of "Product Reviews" and "Questions". The customer 
+8)
 
 
