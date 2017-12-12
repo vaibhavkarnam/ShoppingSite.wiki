@@ -26,7 +26,7 @@ alice can see all the sellers that she follows under the "following" tab in the 
 - Alice can see all her favorite/liked products under the "liked products" tab.
 
 ## 6)A user related to a domain object
-Bob being the seller can create the products, bob goes to profile page and clicks on link "Create Product" , fills in all the details and clicks on "create" and the product will be created.
+Bob being the seller can create the products, bob goes to profile page and clicks on link "Create Product" , fills in all the details (all fields are mandatory) and clicks on "create" and the product will be created.
 
 ## 7)A domain object related to another domain object
 A product consists of "Product Reviews" and "Questions". The customers can give the reviews about the product.
