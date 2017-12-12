@@ -37,6 +37,8 @@ Alice searches for a product "Iphone" and then clicks on the particular product 
 
 9) Once admin clicks on the "Admin" tab from the home page, the admin can view/list all the users of the application.
 
-10)
+10)In the Admin page the admin the edit/update a users information by clicking on the "tick" mark next to the user under the Update column. The admin is navigated to the profile information page where he will update details and click on update button. Message comes up saying "Update Successful".
+
+11)Admin goes back to the admin page by clicking "Admin" tab on the right corner of the screen, now admin can remove a user by clicking on the "Delete" symbol under the delete column and the user will be deleted from the system.
 
 
