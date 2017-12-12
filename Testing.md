@@ -53,8 +53,8 @@ Admin goes back to the admin page by clicking "Admin" tab on the right corner of
 
 12)bob : Logs in with his username and password
 -bob can see all the products that he has created by clicking on "My Account" on his home page and that navigates him to the profile page and there under the "your products" tab he can see all the products that he has created
+- By clicking on create product in the profile page, bob is redirected to the create product page. Here he can enter the product details to create a product. Please make sure to enter all the fields and then click on create product.
 - bob can delete the products from "your products" tab by clicking on the "delete" button.
-By clicking on create product in the profile page, bob is redirected to the create product page. Here he can enter the product details to create a product. Please make sure to enter all the fields and then click on create product.
 - bob can update the product he created from the list of products under "Your Products" in profile page, clicks on 
  "update" button, edits the information after filling in all the fields(all fields are mandatory)and clicks on update and he is navigated to the product detail page.
 - bob can see all the customers who are following him under the "Followed" tab in the profile page
