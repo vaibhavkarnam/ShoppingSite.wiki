@@ -65,3 +65,4 @@ Admin goes back to the admin page by clicking "Admin" tab on the right corner of
 14)When logged in as Dan using his username and password, he sees a tab user queries in the profile page. It contains all the questions asked by the customers.
  He can answer them by clicking on the pen icon next to the questions. He is redirected to a page where he can type the answer and post them. The answer is then updated in the product details page under answered questions and also in the profile page of the customer who asked the question. The answer is updated in the my queries tab. 
 
+The Demo of this project has been uploaded in youtube at the link - https://youtu.be/XfCY67s5h2E
