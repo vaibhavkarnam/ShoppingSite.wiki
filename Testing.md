@@ -41,6 +41,8 @@ Alice searches for a product "Iphone" and then clicks on the particular product 
 12)bob : Logs in with his username and password
 -bob can see all the products that he has created by clicking on "My Account" on his home page and that navigates him to the profile page and there under the "your products" tab he can see all the products that he has created
 - bob can delete the products from "your products" tab by clicking on the "delete" button.
+- bob can update the product he created from the list of products under "Your Products" in profile page, clicks on 
+ "update" button , edits the information and clicks on update and he is navigated to the product detail page.
 - bob can see all the customers who are following him under the "Followed" tab in the profile page
 
 13)Charlie: Logs in with his username and password
