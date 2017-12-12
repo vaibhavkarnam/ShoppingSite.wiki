@@ -61,6 +61,6 @@ Admin goes back to the admin page by clicking "Admin" tab on the right corner of
 13)Charlie: Logs in with his username and password
 - charlie navigates to his profile page by clicking on "My Account" and then goes to "Returned Orders" tab, there he can reject the return requests if he wants to and the return order will be cancelled
 
-14)When logged in as Dan, he sees a tab user queries in the profile page. It contains all the questions asked by the customers.
+14)When logged in as Dan using his username and password, he sees a tab user queries in the profile page. It contains all the questions asked by the customers.
  He can answer them by clicking on the pen icon next to the questions. He is redirected to a page where he can type the answer and post them. The answer is then updated in the product details page under answered questions and also in the profile page of the customer who asked the question. The answer is updated in the my queries tab. 
 
