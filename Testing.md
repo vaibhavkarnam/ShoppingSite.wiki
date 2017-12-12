@@ -2,7 +2,7 @@
 
 -clicks on the My Account link on home page and it navigates to Customer Profile screen and clicks on the Product Sellers button where alice can see list of all registered Sellers.
 
--clicks on product sellers button and alice identifies the Seller she wants to follow and clicks on "Follow Me" button and returns to home screen by clicking the home button on the footer
+-clicks on product sellers button and alice identifies the Seller she wants to follow and clicks on "Follow Me" button and returns to home screen by clicking the home button on the footer.
 
 2)alice searches for the product that she wants to buy "iphone" and is navigated to the list screen with all the search results, where she can see the name, rating and the price of the product.
 
@@ -16,10 +16,7 @@
 - Alice can view all the products that she has ordered to date under the "Your Orders" tab.
 - Alice can view all the products that she has returned to date on "Returned Products" tab
 
-5)
--Alice can see all her favorite/liked products under the "liked products" tab.
--Bob can see all the products that he has created under the "your products" tab
-- Bob can see all the customers who are following him under the "Followed" tab.
+5)Alice can see all her favorite/liked products under the "liked products" tab.
 
 6)Bob being the seller can create the products, bob goes to profile page and clicks on link "Create Product" , fills in all the details and clicks on "create" and the product will be created.
 
@@ -40,5 +37,9 @@ Alice searches for a product "Iphone" and then clicks on the particular product 
 10)In the Admin page the admin the edit/update a users information by clicking on the "tick" mark next to the user under the Update column. The admin is navigated to the profile information page where he will update details and click on update button. Message comes up saying "Update Successful".
 
 11)Admin goes back to the admin page by clicking "Admin" tab on the right corner of the screen, now admin can remove a user by clicking on the "Delete" symbol under the delete column and the user will be deleted from the system.
+
+12)bob : Logs in with his username and password
+-bob can see all the products that he has created by clicking on "My Account" on his home page and that navigates him to the profile page and there under the "your products" tab he can see all the products that he has created
+- bob can see all the customers who are following him under the "Followed" tab in the profile page
 
 
