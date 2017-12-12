@@ -43,5 +43,8 @@ Alice searches for a product "Iphone" and then clicks on the particular product 
 - bob can delete the products from "your products" tab by clicking on the "delete" button.
 - bob can see all the customers who are following him under the "Followed" tab in the profile page
 
+13)Charlie: Logs in with his username and password
+- 
+
 
 
