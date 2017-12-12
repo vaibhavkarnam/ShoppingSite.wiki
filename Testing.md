@@ -8,6 +8,14 @@
 
 3)alice then clicks on a particular product from the list and it navigates alice to that products details page. Where she can see the details of that product.
 
-4)alice navigates to her profile page by clicking on "My Account" on details page or on home page and she can see all the sellers she follows under the "Following" tab.
+4)alice navigates to her profile page by clicking on "My Account" on details page or on home page and 
+
+- Alice can see all the products that she has liked under the "liked products" tab, 
+- Alice can view all the reviews that she has given for any product under the "your reviews" tab
+- Alice can view all the queries she has created for a related product under the "Your Queries" tab
+- Alice can view all the products that she has ordered to date under the "Your Orders" tab.
+- Alice can view all the products that she has returned to date on "Returned Products" tab
 
 5)
+
+
