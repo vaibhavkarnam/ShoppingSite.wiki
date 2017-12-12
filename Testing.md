@@ -46,7 +46,7 @@ Alice searches for a product "Iphone" and then clicks on the particular product 
 - bob can see all the customers who are following him under the "Followed" tab in the profile page
 
 13)Charlie: Logs in with his username and password
-- 
+- charlie navigates to his profile page by clicking on "My Account" and then goes to "Returned Orders" tab, there he can reject the return requests if he wants to and the return order will be cancelled
 
 
 
