@@ -26,11 +26,17 @@
 7)A product consists of "Product Reviews" and "Questions". The customers can give the reviews about the product.
 Alice searches for a product "Iphone" and then clicks on the particular product from the product list screen and that navigates her to product details screen.
 
--In the product details page under "Write a review" tab, Alice writes a review and post it.
--In the product details page Alice asks specific questions related to the product and post it.
-- Alice orders the "Iphone" in the details page and the product will be shown to Alice in the profile page.
-- Alice can return the product if she wants to return.
+-In the product details page under "Write a review" tab, Alice writes a review and posts it.
+-In the product details page Alice asks specific questions related to the product under the "Have a Question" tab and 
+ posts it.
+- Alice orders the "Iphone" in the details page by clicking on "Order" button on the details screen and the product will 
+  be shown to Alice in the profile page.
+- Alice can return the product if she wants to return from the details page by clicking on "Return Product"
 
-8)
+8)admin logs into the system and clicks on "Admin" tab on the home page, admin is navigated to the Admin management page. admin enters the username, password and also selects the user type and clicks on "Create" button and the new user is added to the system
+
+9) Once admin clicks on the "Admin" tab from the home page, the admin can view/list all the users of the application.
+
+10)
 
 
