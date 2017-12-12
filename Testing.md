@@ -16,6 +16,14 @@
 - Alice can view all the products that she has ordered to date under the "Your Orders" tab.
 - Alice can view all the products that she has returned to date on "Returned Products" tab
 
-5)
+5)Alice can see all her favorite/liked products under the "liked products" tab.
+
+6)Bob can see all the products that he has created under the "your products" tab
+
+7)Bob can see all the customers who are following him under the "Followed" tab.
+
+8)Bob being the seller can create the products, bob goes to profile page and clicks on link "Create Product" , fills in all the details and clicks on "create" and the product will be created.
+
+9)A product consists of "Product Reviews" and "Questions". The customer 
 
 
