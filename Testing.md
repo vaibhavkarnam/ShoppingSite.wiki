@@ -73,4 +73,4 @@ Admin goes back to the admin page by clicking "Admin" tab on the right corner of
 
 15)User can upload profile picture in his/her profile page
 
-The Demo of this project has been uploaded in youtube at the link - https://youtu.be/XfCY67s5h2E
+The Demo of this project has been uploaded in youtube at the link - https://youtu.be/BblyI_gm2d0
