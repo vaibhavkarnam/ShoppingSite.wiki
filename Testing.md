@@ -1,3 +1,9 @@
+General Flow : 
+-User can navigate from profile page to home page on click of "Home button" on the footer bar
+-User can navigate to the top of the page by using red button which appears in the red bottom of the page
+-Admin can see his profile by clicking "My Account" and perform user related operations in the "Admin" tab
+
+
 ## 1)A user related to another user
 Registered Customer alice logs in by clicking on the login button on the navbar and by providing the registered username and password
 
@@ -64,5 +70,7 @@ Admin goes back to the admin page by clicking "Admin" tab on the right corner of
 
 14)When logged in as Dan using his username and password, he sees a tab user queries in the profile page. It contains all the questions asked by the customers.
  He can answer them by clicking on the pen icon next to the questions. He is redirected to a page where he can type the answer and post them. The answer is then updated in the product details page under answered questions and also in the profile page of the customer who asked the question. The answer is updated in the my queries tab. 
+
+15)User can upload profile picture in his/her profile page
 
 The Demo of this project has been uploaded in youtube at the link - https://youtu.be/XfCY67s5h2E
