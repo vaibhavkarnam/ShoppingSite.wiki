@@ -6,19 +6,19 @@ The application has been hosted on Heroku, Please find the link below
 
 role : Customer,
 username : alice,
-password : alice,
+password : alice
 
 role : Seller,
 username : bob,
-password : bob,
+password : bob
 
 role : Technician,
 username : charlie,
-password : charlie,
+password : charlie
 
 role : Customer Support,
 username : dan,
-password : dan,
+password : dan
 
 role : Admin,
 username : admin,
