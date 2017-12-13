@@ -1,6 +1,6 @@
 ### General Flow:
 * User can navigate from profile page to home page on click of "Home button" on the footer bar
-* User can navigate to the top of the page by using red button which appears in the red bottom of the page
+* User can navigate to the top of the page by using red button which appears in the red at the right bottom of the page
 * Admin can see his profile by clicking "My Account" and perform user related operations in the "Admin" tab
 
 
